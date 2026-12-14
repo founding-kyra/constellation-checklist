@@ -1,0 +1,4 @@
+.DS_Store
+.wrangler/
+# The paid guide + checklist live only on the Cloudflare Worker (worker/), never in this public repo.
+worker/
