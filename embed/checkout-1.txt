@@ -36,10 +36,4 @@
     <p class="pr" style="margin:0">$47<small>One-time</small></p>
   </div>
 </div>
-<script>
-(function(){
-function kill(){var n=0;document.querySelectorAll("p,div,span,h1,h2,h3,h4,h5,h6").forEach(function(e){if(e.children.length===0&&/upgrade your order\s*&\s*save/i.test(e.textContent)){e.style.display="none";n++}});return n}
-kill();var o=new MutationObserver(function(){kill()});o.observe(document.body,{childList:true,subtree:true});setTimeout(function(){o.disconnect()},20000);
-})();
-</script>
 </div>
