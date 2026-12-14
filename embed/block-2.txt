@@ -37,7 +37,7 @@
     <p class="mono eb">FAQ's</p>
     <h2>Good <em>questions.</em></h2>
     <details><summary>Do I need Google Drive?</summary><p>No. You download the folders and drop them wherever you keep your business: Google Drive, Notion, Dropbox or your computer.</p></details>
-    <details><summary>How long does it take?</summary><p>The walkthrough is about 8 minutes. Gathering is at your own pace. Do one folder a week, or all of it in a weekend.</p></details>
+    <details><summary>How long does it take?</summary><p>The guide is a short read. Gathering is at your own pace. Do one folder a week, or all of it in a weekend.</p></details>
     <details><summary>I'm just starting out. Is this for me?</summary><p>Yes. Pick "Starting out" and the checklist shows only what applies to you, so you build the home before the clutter shows up.</p></details>
     <details><summary>Will you build my brand for me?</summary><p>This kit is the gathering step, done by you. If you want me to take it from here, that's The Partnership.</p></details>
   </div>

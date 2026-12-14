@@ -28,7 +28,7 @@
   <h1>Navigate your brand's <em>constellation.</em></h1>
   <div class="sum">
     <ul>
-      <li>The video walkthrough</li>
+      <li>The written guide</li>
       <li>The checklist, filtered by your stage</li>
       <li>The Drive folder system, with a note in every folder</li>
       <li>The Logins Map</li>

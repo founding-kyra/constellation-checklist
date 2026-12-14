@@ -29,7 +29,7 @@
   <div class="card">
     <ol>
       <li><b>Check your inbox for two emails:</b> your receipt, and your login for the course.</li>
-      <li><b>Sign in</b> and press play on the walkthrough.</li>
+      <li><b>Sign in</b> and open the guide.</li>
       <li><b>Grab the folder system</b> from the lesson and start with 0 · Start Here.</li>
     </ol>
   </div>
