@@ -38,7 +38,7 @@ html,body{background:#f8e6dc!important;margin:0!important}
       <li><b>Check your inbox:</b> your receipt, and an email with your guide, so you can come back to it anytime.</li>
     </ol>
   </div>
-  <div class="btns"><a class="pill" href="https://constellation-checklist.kyraaulani.workers.dev/g-z1yhdsym6whn/" target="_blank" rel="noopener">Open your guide <span>→</span></a><a class="pill ghost" href="https://constellation-checklist.kyraaulani.workers.dev/g-z1yhdsym6whn/Navigate-Your-Brands-Constellation-Guide.pdf" target="_blank" rel="noopener">Download the PDF</a></div>
+  <div class="btns"><a class="pill" href="https://founding-kyra.github.io/constellation-checklist/g-z1yhdsym6whn/" target="_blank" rel="noopener">Open your guide <span>→</span></a><a class="pill ghost" href="https://founding-kyra.github.io/constellation-checklist/g-z1yhdsym6whn/Navigate-Your-Brands-Constellation-Guide.pdf" target="_blank" rel="noopener">Download the PDF</a></div>
   <p class="small">No guide email after 10 minutes? Check your spam folder, or write to me at <a href="mailto:hello@kyraaulani.art">hello@kyraaulani.art</a>.</p>
 </div>
 </section>
