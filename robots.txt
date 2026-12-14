@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /g-z1yhdsym6whn/
