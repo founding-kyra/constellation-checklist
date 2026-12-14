@@ -1,4 +1,4 @@
-<div id="kc" class="kco">
+<section id="kc" class="kco">
 <style>
 #kc.kco{color-scheme:light only;--esp:#390d03;--moss:#514619;--org:#d4521e;--rust:#9b3a12;--peach:#f2c4ac;--blush:#f8e6dc;--linen:#f5f3ef;--paper:#faf8f4;--muted:#665a4d;background:var(--blush);color:var(--esp);font:17px/1.7 "Atkinson Hyperlegible",system-ui,sans-serif;padding:clamp(56px,8vw,96px) 0 clamp(32px,4vw,48px);position:relative;overflow:hidden}
 #kc.kco *{box-sizing:border-box}
@@ -36,4 +36,4 @@
     <p class="pr" style="margin:0">$47<small>One-time</small></p>
   </div>
 </div>
-</div>
+</section>
