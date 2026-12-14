@@ -1,0 +1,55 @@
+<div id="kc">
+<style>
+#kc{color-scheme:light only;--esp:#390d03;--moss:#514619;--org:#d4521e;--rust:#9b3a12;--peach:#f2c4ac;--blush:#f8e6dc;--sand:#efeae0;--paper:#faf8f4;--linen:#f5f3ef;--muted:#665a4d;--rule:#e3ded8;--ease:cubic-bezier(.2,.7,.2,1);--sh:0 30px 60px -34px rgba(57,13,3,.5);background:var(--linen);color:var(--esp);font:17px/1.75 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+#kc *{box-sizing:border-box;min-width:0}
+#kc h1,#kc h2,#kc h3{font-family:Fraunces,Georgia,serif;font-weight:300;margin:0;line-height:1.05;letter-spacing:.01em;color:inherit}
+#kc em{font-style:italic;text-transform:none}
+#kc p{margin:0}
+#kc p+p{margin-top:18px}
+#kc .w{max-width:1200px;margin:0 auto;padding:0 clamp(24px,6vw,80px)}
+#kc .n9{max-width:900px}
+#kc .band{padding:clamp(88px,11vw,140px) 0}
+#kc .mono{font-family:Inconsolata,monospace;font-stretch:112%;font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:12px}
+#kc .eb{color:var(--rust);margin-bottom:14px}
+#kc h2{font-size:clamp(36px,4.4vw,56px);text-transform:uppercase;margin-bottom:40px}
+#kc h2 em{color:var(--org)}
+#kc .serif{font-family:Fraunces,serif;font-weight:300;font-size:clamp(24px,2.6vw,30px);line-height:1.3}
+#kc .hl{background:linear-gradient(transparent 55%,var(--peach) 55%)}
+#kc .pill{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 34px;border-radius:999px;background:var(--esp);color:var(--linen);font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .35s var(--ease),background .3s,box-shadow .35s}
+#kc .pill:hover{background:var(--moss);transform:translateY(-2px);box-shadow:0 16px 30px -18px rgba(57,13,3,.65)}
+#kc .note{margin-top:14px;color:var(--muted);font-size:14px}
+#kc .dark{background:var(--esp);color:var(--sand)}
+#kc .dark .eb{color:var(--peach)}#kc .dark h2 em{color:var(--peach)}
+#kc .dark p{color:rgba(239,234,224,.85)}
+@keyframes kctw{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:.9;transform:scale(1) rotate(20deg)}}
+@media (prefers-reduced-motion:reduce){#kc *,#kc *::before,#kc *::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+#kc .faq details{border-bottom:1px solid var(--rule);padding:22px 0}
+#kc .faq summary{cursor:pointer;list-style:none;font-family:Fraunces,serif;font-weight:300;font-size:clamp(22px,2.4vw,28px);line-height:1.3;display:flex;justify-content:space-between;gap:20px}
+#kc .faq summary::-webkit-details-marker{display:none}
+#kc .faq summary:after{content:"+";color:var(--org);flex:none}
+#kc .faq details[open] summary:after{content:"–"}
+#kc .faq details p{margin-top:12px;color:var(--muted);max-width:720px}
+</style>
+<section class="band faq">
+  <div class="w n9">
+    <p class="mono eb">FAQ's</p>
+    <h2>Good <em>questions.</em></h2>
+    <details><summary>Do I need Google Drive?</summary><p>No. You download the folders and drop them wherever you keep your business: Google Drive, Notion, Dropbox or your computer.</p></details>
+    <details><summary>How long does it take?</summary><p>The walkthrough is about 8 minutes. Gathering is at your own pace. Do one folder a week, or all of it in a weekend.</p></details>
+    <details><summary>I'm just starting out. Is this for me?</summary><p>Yes. Pick "Starting out" and the checklist shows only what applies to you, so you build the home before the clutter shows up.</p></details>
+    <details><summary>Will you build my brand for me?</summary><p>This kit is the gathering step, done by you. If you want me to take it from here, that's The Partnership.</p></details>
+  </div>
+</section>
+
+<style>
+#kc .next{text-align:center;padding:56px 0 72px}
+#kc .next a{color:var(--esp);font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(24px,2.6vw,30px);text-decoration:none;border-bottom:1px solid var(--org)}
+#kc .next a:hover{color:var(--moss)}
+</style>
+<section class="next">
+  <div class="w"><a href="https://www.kyraaulani.art/partnership">Want me to make it real? The Partnership →</a></div>
+</section>
+
+</div>

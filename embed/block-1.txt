@@ -1,0 +1,287 @@
+<div id="kc">
+<style>
+#kc{color-scheme:light only;--esp:#390d03;--moss:#514619;--org:#d4521e;--rust:#9b3a12;--peach:#f2c4ac;--blush:#f8e6dc;--sand:#efeae0;--paper:#faf8f4;--linen:#f5f3ef;--muted:#665a4d;--rule:#e3ded8;--ease:cubic-bezier(.2,.7,.2,1);--sh:0 30px 60px -34px rgba(57,13,3,.5);background:var(--linen);color:var(--esp);font:17px/1.75 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+#kc *{box-sizing:border-box;min-width:0}
+#kc h1,#kc h2,#kc h3{font-family:Fraunces,Georgia,serif;font-weight:300;margin:0;line-height:1.05;letter-spacing:.01em;color:inherit}
+#kc em{font-style:italic;text-transform:none}
+#kc p{margin:0}
+#kc p+p{margin-top:18px}
+#kc .w{max-width:1200px;margin:0 auto;padding:0 clamp(24px,6vw,80px)}
+#kc .n9{max-width:900px}
+#kc .band{padding:clamp(88px,11vw,140px) 0}
+#kc .mono{font-family:Inconsolata,monospace;font-stretch:112%;font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:12px}
+#kc .eb{color:var(--rust);margin-bottom:14px}
+#kc h2{font-size:clamp(36px,4.4vw,56px);text-transform:uppercase;margin-bottom:40px}
+#kc h2 em{color:var(--org)}
+#kc .serif{font-family:Fraunces,serif;font-weight:300;font-size:clamp(24px,2.6vw,30px);line-height:1.3}
+#kc .hl{background:linear-gradient(transparent 55%,var(--peach) 55%)}
+#kc .pill{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 34px;border-radius:999px;background:var(--esp);color:var(--linen);font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .35s var(--ease),background .3s,box-shadow .35s}
+#kc .pill:hover{background:var(--moss);transform:translateY(-2px);box-shadow:0 16px 30px -18px rgba(57,13,3,.65)}
+#kc .note{margin-top:14px;color:var(--muted);font-size:14px}
+#kc .dark{background:var(--esp);color:var(--sand)}
+#kc .dark .eb{color:var(--peach)}#kc .dark h2 em{color:var(--peach)}
+#kc .dark p{color:rgba(239,234,224,.85)}
+@keyframes kctw{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:.9;transform:scale(1) rotate(20deg)}}
+@media (prefers-reduced-motion:reduce){#kc *,#kc *::before,#kc *::after{animation:none!important;transition:none!important}}
+</style>
+
+<style>
+#kc .hero{position:relative;overflow:hidden;background:var(--blush);text-align:center}
+#kc .stars{position:absolute;inset:0;pointer-events:none}
+#kc .stars i{position:absolute;font-style:normal;line-height:1;color:var(--org);animation:kctw 3.2s var(--ease) infinite}
+#kc .stars i:nth-child(3n){color:var(--rust)}
+#kc .hero .w{position:relative}
+#kc .hero h1{font-size:clamp(42px,5.2vw,72px);text-transform:uppercase;margin:4px 0 26px}
+#kc .hero h1 em{color:var(--org)}
+#kc .hero .lead{font-size:19px;max-width:620px;margin:0 auto 40px}
+#kc .hero.band{padding-bottom:0}
+#kc .phone{--pw:clamp(240px,30vw,320px);position:relative;width:var(--pw);margin:64px auto calc(var(--pw) * -0.217);padding:10px;border-radius:calc(var(--pw) * .16);background:#1c1a19;box-shadow:0 0 0 2px #3a3532,0 40px 80px -30px rgba(57,13,3,.6);transform:rotate(-2deg)}
+#kc .phone img{display:block;width:100%;height:auto;aspect-ratio:1179/2556;object-fit:cover;border-radius:calc(var(--pw) * .13)}
+#kc .phone:before{content:"";position:absolute;top:calc(10px + var(--pw) * .03);left:50%;transform:translateX(-50%);width:28%;height:calc(var(--pw) * .085);border-radius:999px;background:#000;z-index:1}
+</style>
+<section class="hero band">
+  <div class="stars" aria-hidden="true"><i style="left:6%;top:14%;font-size:18px">✦</i><i style="left:15%;top:72%;font-size:11px;animation-delay:.8s">✦</i><i style="left:26%;top:8%;font-size:9px;animation-delay:1.6s">✦</i><i style="left:72%;top:10%;font-size:14px;animation-delay:.4s">✦</i><i style="left:86%;top:30%;font-size:20px;animation-delay:1.2s">✦</i><i style="left:92%;top:78%;font-size:12px;animation-delay:2.2s">✦</i><i style="left:4%;top:46%;font-size:10px;animation-delay:2.6s">✦</i><i style="left:58%;top:90%;font-size:13px;animation-delay:.9s">✦</i></div>
+  <div class="w n9">
+    <p class="mono eb">For founders who are done hunting for their own files</p>
+    <h1>Navigate your brand's <em>constellation.</em></h1>
+    <p class="lead">Everything a founder gathers into <span class="hl">one source of truth</span>, sorted by the six areas of my Brand Constellation.</p>
+    <a class="pill" href="#order">Get it · $47 <span>↓</span></a>
+    <p class="note">One-time · Work at your own pace</p>
+    <div class="phone"><img alt="A Brand Constellation hub on a phone: six areas orbiting the brand's name, each marked ready, in progress or planning" src="https://founding-kyra.github.io/constellation-checklist/assets/constellation-phone.jpg"></div>
+  </div>
+</section>
+
+<style>
+#kc .quiz{list-style:none;padding:0;margin:0 0 36px;display:grid;gap:12px}
+#kc .quiz label{display:flex;gap:16px;align-items:flex-start;background:var(--paper);border:1.5px solid var(--rule);border-radius:10px;padding:16px 20px;cursor:pointer;font-size:18px;line-height:1.5;transition:border-color .35s var(--ease),background .35s}
+#kc .quiz input{appearance:none;flex:none;width:24px;height:24px;margin:2px 0 0;border:1.5px solid var(--esp);border-radius:50%;display:grid;place-items:center;cursor:pointer}
+#kc .quiz input:checked{background:var(--esp)}
+#kc .quiz input:checked::after{content:"✓";color:var(--linen);font-size:13px;font-weight:700}
+#kc .quiz label:has(input:checked){border-color:var(--org);background:#fff8f3}
+#kc .quiz-out{opacity:.35;transition:opacity .5s var(--ease)}
+#kc .quiz-out.on{opacity:1}
+</style>
+<section class="band">
+  <div class="w n9">
+    <p class="mono eb">Quick check</p>
+    <h2>Any of this <em>ring a bell?</em></h2>
+    <ul class="quiz">
+      <li><label><input type="checkbox"><span>Someone asks for your logo, and you go digging through your downloads.</span></label></li>
+      <li><label><input type="checkbox"><span>Your domain login lives with a web person you haven't talked to in two years.</span></label></li>
+      <li><label><input type="checkbox"><span>Your best photos are screenshots.</span></label></li>
+      <li><label><input type="checkbox"><span>Your offer is half in your notes app, half in your head.</span></label></li>
+      <li><label><input type="checkbox"><span>You hire help, and the first weeks go to finding things.</span></label></li>
+    </ul>
+    <p class="serif quiz-out" id="kc-out">Checked even one? You might have a <span class="hl">scattered</span> brand. The good news is: I have a solution for that.</p>
+  </div>
+</section>
+
+<style>
+#kc .big{display:flex;flex-wrap:wrap;gap:40px;margin-bottom:48px}
+#kc .big div{flex:1 1 260px}
+#kc .big b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(56px,6vw,80px);line-height:1;color:var(--peach)}
+#kc .big small{font-size:.4em}
+#kc .stall{list-style:none;padding:0;margin:24px 0 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 32px}
+#kc .stall li{position:relative;padding-left:38px;line-height:1.5;color:var(--paper)}
+#kc .stall li:before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--org);color:var(--paper);font-size:13px;font-weight:700;display:grid;place-items:center}
+</style>
+<section class="band dark">
+  <div class="w n9">
+    <h2>Btw, your website is rarely <em>the problem.</em></h2>
+    <p>When I look at what actually holds my clients' projects up, it's the pieces nobody can find:</p>
+    <ul class="stall"><li>The domain login</li><li>The logo files</li><li>The email list</li><li>The payment setup</li><li>The intake forms</li><li>A settled offer and price</li></ul>
+    <p>Find those, and everything after moves faster: your website, your launch, every person you hire.</p>
+  </div>
+</section>
+
+<style>
+#kc .me{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+#kc .me .t{flex:1 1 440px}
+#kc .me .ph{flex:0 1 380px;margin:0 auto}
+#kc .me .ph img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;box-shadow:0 30px 60px -30px rgba(57,13,3,.55);transform:rotate(-2deg)}
+#kc .me .facts{flex:1 1 300px;display:grid;gap:0}
+#kc .me .facts div{padding:22px 0;border-top:1px solid rgba(57,13,3,.18)}
+#kc .me .facts div:last-child{border-bottom:1px solid rgba(57,13,3,.18)}
+#kc .me .facts b{display:block;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(34px,3.6vw,44px);line-height:1.1;color:var(--org);margin-bottom:4px}
+#kc .me .facts span{color:var(--muted);font-size:15px}
+</style>
+<section class="band" style="background:var(--sand)">
+  <div class="w">
+    <div class="me">
+      <div class="ph"><img alt="Kyra Aulani, creative director" src="https://founding-kyra.github.io/constellation-checklist/assets/kyra-headshot.jpg"></div>
+      <div class="t">
+        <p class="mono eb">Hey, I'm Kyra</p>
+        <h2>Brand architect <em>for visionaries.</em></h2>
+        <p>I'm a self-taught designer turned creative director. Before I touch a logo or a website for any client, I gather everything their business runs on into one place. I call it the Brand Constellation: your Brand Home at the centre, and everything else orbiting around it.</p>
+        <p>This kit hands you that exact first step.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#kc .intro{background:var(--blush);text-align:center}
+#kc .intro h2{margin-bottom:24px}
+#kc .intro .serif{max-width:720px;margin:0 auto 40px}
+#kc .outs{list-style:none;padding:0;margin:0 auto 44px;max-width:640px;text-align:left;display:grid;gap:12px}
+#kc .outs li{padding-left:36px;position:relative;line-height:1.5}
+#kc .outs li:before{content:"✓";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--esp);color:var(--linen);font-size:13px;font-weight:700;display:grid;place-items:center}
+</style>
+<section class="band intro">
+  <div class="w n9">
+    <h2>Navigate your brand's <em>constellation.</em></h2>
+    <p class="serif">A short video walkthrough, a checklist built for your stage in the game, and a ready-made folder system. Together they turn a scattered business into one home you can operate from.</p>
+    <ul class="outs">
+      <li>Know exactly where every logo, login and photo lives</li>
+      <li>Hand any designer, VA or web person one folder, and they start working instead of hunting</li>
+      <li>See the gaps holding your launch back, starred so you fix them first</li>
+      <li>Get everything out of your head and into one place</li>
+    </ul>
+    <a class="pill" href="#order">I want this · $47 <span>↓</span></a>
+  </div>
+</section>
+
+<style>
+#kc .items{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:56px}
+#kc .item{background:var(--paper);border-radius:12px;padding:clamp(24px,3vw,34px);box-shadow:var(--sh)}
+@media (max-width:760px){#kc .items{grid-template-columns:1fr}}
+#kc .item .n{font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:56px;color:var(--org);line-height:1;display:block;margin-bottom:14px}
+#kc .item h3{font-size:26px;line-height:1.3;margin-bottom:10px}
+#kc .item p{color:var(--muted);font-size:16px;line-height:1.6}
+#kc .vis{height:180px;border-radius:10px;margin-bottom:22px;display:grid;place-items:center;overflow:hidden;position:relative}
+#kc .v1{background:var(--blush)}
+#kc .mac{width:74%;max-width:240px;transform:rotate(-1.5deg);filter:drop-shadow(0 16px 16px rgba(57,13,3,.3))}
+#kc .lid{background:#1c1a19;border-radius:10px 10px 2px 2px;padding:6px 6px 8px;box-shadow:0 0 0 1px #3a3532}
+#kc .scr{width:100%;aspect-ratio:16/10;background:var(--esp);border-radius:3px;position:relative;overflow:hidden}
+#kc .base{position:relative;width:118%;margin-left:-9%;height:8px;background:#d9d3cc;border-radius:1px 1px 8px 8px}
+#kc .base:before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:18%;height:3px;background:#bfb8b0;border-radius:0 0 4px 4px}
+#kc .scr i{position:absolute;font-style:normal;color:var(--peach);font-size:9px;opacity:.7;animation:kctw 3.2s var(--ease) infinite}
+#kc .play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--org);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(212,82,30,.5);animation:kcpulse 2.4s var(--ease) infinite}
+#kc .play:after{content:"";margin-left:4px;border-left:14px solid var(--paper);border-top:9px solid transparent;border-bottom:9px solid transparent}
+@keyframes kcpulse{0%{box-shadow:0 0 0 0 rgba(212,82,30,.5)}70%{box-shadow:0 0 0 14px rgba(212,82,30,0)}100%{box-shadow:0 0 0 0 rgba(212,82,30,0)}}
+#kc .bar{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;font:500 9px/1 Inconsolata,monospace;letter-spacing:.12em;color:var(--peach)}
+#kc .bar b{flex:1;height:3px;border-radius:3px;background:rgba(242,196,172,.25);position:relative}
+#kc .bar b:before{content:"";position:absolute;left:0;top:0;bottom:0;width:34%;border-radius:3px;background:var(--peach)}
+#kc .bar b:after{content:"";position:absolute;left:34%;top:50%;width:9px;height:9px;border-radius:50%;background:var(--paper);transform:translate(-50%,-50%)}
+#kc .v2{background:var(--sand)}
+#kc .mini{width:84%;background:var(--paper);border-radius:10px;padding:12px 14px;box-shadow:0 18px 30px -20px rgba(57,13,3,.5);transform:rotate(1.2deg)}
+#kc .mini .st{display:flex;gap:5px;margin-bottom:8px}
+#kc .mini .st span{border:1px solid var(--esp);border-radius:999px;padding:3px 7px;font:700 7.5px/1 "Atkinson Hyperlegible",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+#kc .mini .st span.on{background:var(--esp);color:var(--linen)}
+#kc .mini .r{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:11.5px;line-height:1.3;border-top:1px solid var(--rule)}
+#kc .mini .r:before{content:"";flex:none;width:14px;height:14px;border-radius:50%;border:1.3px solid var(--esp);box-sizing:border-box}
+#kc .mini .r.ok:before{content:"✓";background:var(--esp);color:var(--linen);font-size:8px;font-weight:700;display:grid;place-items:center}
+#kc .mini .r.ok span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--org)}
+#kc .mini .r em{color:var(--rust);font-style:normal}
+#kc .v3{background:var(--blush)}
+#kc .tree{width:86%;background:var(--paper);border-radius:10px;padding:10px 14px;box-shadow:0 18px 30px -20px rgba(57,13,3,.5);transform:rotate(-1deg);font-size:11px;line-height:1.3;text-align:left}
+#kc .tree ul{list-style:none;margin:0 0 0 5px;padding:0 0 0 13px}
+#kc .tree li{position:relative;padding:1px 0}
+#kc .tree ul li:before{content:"";position:absolute;left:-12px;top:0;bottom:0;border-left:1px solid var(--peach)}
+#kc .tree ul li:last-child:before{bottom:auto;height:9px}
+#kc .tree ul li:after{content:"";position:absolute;left:-12px;top:9px;width:8px;border-top:1px solid var(--peach)}
+#kc .tree .rw{display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#kc .tree .rw b{font-weight:700}
+#kc .fi{flex:none;position:relative;width:13px;height:9px;margin-top:2px;border-radius:1px 3px 3px 3px;background:var(--peach)}
+#kc .fi:before{content:"";position:absolute;left:0;top:-2px;width:6px;height:3px;border-radius:2px 2px 0 0;background:inherit}
+#kc .fi.dk{background:var(--esp)}#kc .fi.hot{background:var(--org)}
+
+#kc .perks{display:flex;flex-wrap:wrap;gap:10px}
+#kc .perks span{border:1.5px solid var(--esp);border-radius:999px;padding:8px 16px;font-family:Inconsolata,monospace;font-stretch:112%;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+</style>
+<section class="band">
+  <div class="w">
+    <p class="mono eb">What's inside</p>
+    <h2>Three things. <em>One goal.</em></h2>
+    <div class="items">
+      <div class="item"><div class="vis v1" aria-hidden="true"><div class="mac"><div class="lid"><div class="scr"><i style="left:10%;top:14%">✦</i><i style="left:82%;top:22%;animation-delay:1.1s">✦</i><i style="left:70%;top:56%;font-size:7px;animation-delay:2s">✦</i><span class="play"></span><div class="bar"><span>2:41</span><b></b><span>8:00</span></div></div></div><div class="base"></div></div></div><span class="n">01</span><h3>The walkthrough</h3><p>A video walkthrough, about 8 minutes.</p></div>
+      <div class="item"><div class="vis v2" aria-hidden="true"><div class="mini"><div class="st"><span>All</span><span class="on">Starting out</span><span>Rebranding</span></div><div class="r ok"><span>Your origin story, as a voice memo</span></div><div class="r ok"><span>Logo files in every format</span></div><div class="r"><em>★</em>Your domain login</div></div></div><span class="n">02</span><h3>The checklist</h3><p>Every item you tick fills in your constellation map.</p></div>
+      <div class="item"><div class="vis v3" aria-hidden="true"><div class="tree"><div class="rw"><span class="fi dk"></span><b>Your business</b></div><ul><li><div class="rw"><span class="fi dk"></span>0 · Start Here</div></li><li><div class="rw"><span class="fi hot"></span>1 · Brand Home</div></li><li><div class="rw"><span class="fi"></span>2 · Brand Core &amp; Identity</div><ul><li><div class="rw"><span class="fi"></span>Brand Book</div></li></ul></li><li><div class="rw"><span class="fi"></span>3 · Offers &amp; Funnel</div></li><li><div class="rw"><span class="fi"></span>4 · Target Audience</div></li><li><div class="rw"><span class="fi"></span>5 · Marketing</div></li><li><div class="rw"><span class="fi"></span>6 · Vision</div></li></ul></div></div><span class="n">03</span><h3>The folder system</h3><p>Seven ready-made folders, each with a note on what goes inside. Drop them into Google Drive, Notion or anywhere you keep your business.</p></div>
+    </div>
+    <div class="perks"><span>Self-paced</span><span>Works on any device</span><span>Drive, Notion or anywhere</span><span>Filtered by your stage</span></div>
+  </div>
+</section>
+
+<style>
+#kc .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+#kc .tabs button{min-height:44px;border-radius:999px;border:1.5px solid var(--esp);background:transparent;color:var(--esp);padding:0 20px;font:700 12px/1 "Atkinson Hyperlegible",sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:all .35s var(--ease)}
+#kc .tabs button[aria-selected=true]{background:var(--esp);color:var(--linen)}
+#kc .panel{background:var(--paper);border-radius:12px;padding:clamp(24px,4vw,44px);box-shadow:var(--sh)}
+#kc .panel h3{font-size:clamp(28px,3vw,38px);text-transform:uppercase;margin-bottom:8px}
+#kc .panel .bl{color:var(--muted);margin-bottom:22px}
+#kc .panel ul{margin:0;padding-left:20px;display:grid;gap:8px;line-height:1.5}
+</style>
+<section class="band" style="background:var(--sand)">
+  <div class="w">
+        <h2>Everything you'll <em>gather.</em></h2>
+    <div class="tabs" role="tablist" id="kc-tabs"></div>
+    <div class="panel" role="tabpanel" id="kc-panel"></div>
+  </div>
+</section>
+
+<style>
+#kc .stages{display:flex;flex-wrap:wrap;gap:28px}
+#kc .stage{flex:1 1 280px;background:var(--paper);border-radius:12px;padding:28px;box-shadow:var(--sh)}
+#kc .stage h3{font-size:26px;margin-bottom:10px}
+#kc .stage p{color:var(--muted);font-size:16px;line-height:1.6}
+</style>
+<section class="band">
+  <div class="w">
+    <p class="mono eb">Who it's for</p>
+    <h2>Wherever you are <em>right now.</em></h2>
+    <div class="stages">
+      <div class="stage"><h3>Starting out</h3><p>Build the home before the clutter shows up.</p></div>
+      <div class="stage"><h3>Established</h3><p>Pull years of scattered files into one place you can actually use.</p></div>
+      <div class="stage"><h3>Rebranding</h3><p>Gather everything, old logos included, before you hand it to a designer.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+#kc .card{max-width:620px;margin:0 auto;background:var(--paper);border-radius:12px;padding:clamp(32px,5vw,56px);text-align:center;box-shadow:var(--sh);transform:rotate(-1deg);color:var(--esp)}
+#kc .card .price{font-family:Fraunces,serif;font-weight:300;font-size:clamp(56px,7vw,84px);line-height:1;margin:6px 0}
+#kc .card .once{color:var(--muted);margin:0 0 32px}
+#kc .card .outs{max-width:380px}
+#kc .dark .card p{color:var(--esp)}
+#kc .dark .card .eb{color:var(--rust)}
+#kc .dark .card .once{color:var(--muted)}
+</style>
+<section class="band dark" id="order">
+  <div class="w">
+    <div class="card">
+      <p class="mono eb">Navigate your brand's constellation</p>
+      <p class="price">$47</p>
+      <p class="once">One-time</p>
+      <ul class="outs">
+        <li>The video walkthrough</li>
+        <li>The checklist, filtered by your stage</li>
+        <li>The Drive folder system, with a note in every folder</li>
+        <li>The Logins Map</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+var R=document.getElementById("kc");if(!R)return;
+var out=R.querySelector("#kc-out");
+R.querySelectorAll(".quiz input").forEach(function(c){c.addEventListener("change",function(){out.classList.toggle("on",!!R.querySelector(".quiz input:checked"))})});
+var A=[
+["Brand Home","Where the brand comes from and what it stands for.",["Your origin story in your own words (a voice memo counts)","The beliefs you won't compromise on","Your will / won't list"]],
+["Brand Core & Identity","How the brand speaks, looks and shows up.",["Logo files in every format (PNG, SVG, PDF)","Full-resolution headshots, not screenshots","Photos of your work, product or process","Phrases you say over and over"]],
+["Offers & Funnel Architecture","Everything you sell, as one path: a free quick win, a first yes, then the full transformation.",["Your signature offer's name, price and what's inside, written down","Your payment setup, and where its login lives","Your intake and booking forms"]],
+["Target Audience","Who the brand serves and where each person is.",["Answers to three survey questions, in your audience's words","An export of every contact","Your three best clients, and why"]],
+["Marketing & Initiatives","Where the brand shows up and what goes out when.",["Your domain: where it's registered and where the login lives","Your email list export","Every tool you pay for, and who owns the login"]],
+["Vision","Where the business is headed, from the long view to the next step.",["Your three-to-five-year dream, in your words","This year's targets","Everything that lives only in your head"]]];
+var tabs=R.querySelector("#kc-tabs"),panel=R.querySelector("#kc-panel");
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+tabs.innerHTML=A.map(function(a,i){return '<button type="button" role="tab" aria-selected="'+(i===0)+'" data-i="'+i+'">'+esc(a[0])+'</button>'}).join("");
+function show(i){var a=A[i];panel.innerHTML='<h3>'+esc(a[0])+'</h3><p class="bl">'+esc(a[1])+'</p><ul>'+a[2].map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>';
+tabs.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.i==i)})}
+tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(+b.dataset.i)});
+show(0);
+})();
+</script>
+</div>
