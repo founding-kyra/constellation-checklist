@@ -45,7 +45,7 @@
     <p class="mono eb">For founders who are done hunting for their own files</p>
     <h1>Navigate your brand's <em>constellation.</em></h1>
     <p class="lead">Everything a founder gathers into <span class="hl">one source of truth</span>, sorted by the six areas of my Brand Constellation.</p>
-    <a class="pill" href="#order">Get it · $47 <span>↓</span></a>
+    <a class="pill" href="/constellation-checkout">Get it · $47 <span>→</span></a>
     <p class="note">One-time · Work at your own pace</p>
     <div class="phone"><img alt="A Brand Constellation hub on a phone: six areas orbiting the brand's name, each marked ready, in progress or planning" src="https://founding-kyra.github.io/constellation-checklist/assets/constellation-phone.jpg"></div>
   </div>
@@ -137,7 +137,7 @@
       <li>See the gaps holding your launch back, starred so you fix them first</li>
       <li>Get everything out of your head and into one place</li>
     </ul>
-    <a class="pill" href="#order">I want this · $47 <span>↓</span></a>
+    <a class="pill" href="/constellation-checkout">I want this · $47 <span>→</span></a>
   </div>
 </section>
 
@@ -259,6 +259,7 @@
         <li>The Drive folder system, with a note in every folder</li>
         <li>The Logins Map</li>
       </ul>
+      <a class="pill" href="/constellation-checkout">Get it · $47 <span>→</span></a>
     </div>
   </div>
 </section>
