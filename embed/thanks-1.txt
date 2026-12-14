@@ -1,0 +1,39 @@
+<section id="kc" class="kco">
+<style>
+#kc.kco{color-scheme:light only;--esp:#390d03;--org:#d4521e;--rust:#9b3a12;--blush:#f8e6dc;--linen:#f5f3ef;--paper:#faf8f4;--muted:#665a4d;background:var(--blush);color:var(--esp);font:17px/1.7 "Atkinson Hyperlegible",system-ui,sans-serif;padding:clamp(64px,9vw,120px) 0;position:relative;overflow:hidden;min-height:70vh}
+#kc.kco *{box-sizing:border-box}
+#kc.kco .w{max-width:720px;margin:0 auto;padding:0 clamp(24px,6vw,48px);position:relative}
+#kc.kco .eb{font-family:Inconsolata,monospace;font-stretch:112%;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin:0 0 14px}
+#kc.kco h1{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(38px,5vw,60px);line-height:1.05;text-transform:uppercase;margin:0 0 24px}
+#kc.kco h1 em{font-style:italic;text-transform:none;color:var(--org)}
+#kc.kco p{margin:0 0 16px;max-width:560px}
+#kc.kco .card{background:var(--paper);border-radius:20px;padding:26px 30px;box-shadow:0 30px 60px -34px rgba(57,13,3,.45);margin:32px 0}
+#kc.kco ol{margin:0;padding:0;list-style:none;counter-reset:s}
+#kc.kco li{counter-increment:s;position:relative;padding-left:44px;margin:14px 0}
+#kc.kco li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--esp);color:var(--linen);font:600 13px/28px Inconsolata,monospace;text-align:center}
+#kc.kco .pill{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 34px;border-radius:999px;background:var(--esp);color:var(--linen);font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+#kc.kco .pill:hover{background:#514619}
+#kc.kco .small{font-size:15px;color:var(--muted);margin-top:28px}
+#kc.kco .small a{color:var(--rust)}
+#kc.kco .star{position:absolute;color:var(--org);opacity:.5;animation:kcotw 3.2s ease-in-out infinite}
+@keyframes kcotw{0%,100%{opacity:.15;transform:scale(.8)}50%{opacity:.7;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#kc.kco .star{animation:none}}
+</style>
+<span class="star" style="top:14%;left:8%;font-size:14px">✦</span>
+<span class="star" style="top:22%;right:10%;font-size:18px;animation-delay:1.1s">✦</span>
+<span class="star" style="bottom:18%;left:14%;font-size:11px;animation-delay:2s">✦</span>
+<div class="w">
+  <p class="eb">You're in</p>
+  <h1>Your brand's <em>constellation</em> starts here.</h1>
+  <p>You just took the first step most founders skip: gathering everything your business runs on into one home.</p>
+  <div class="card">
+    <ol>
+      <li><b>Check your inbox for two emails:</b> your receipt, and your login for the course.</li>
+      <li><b>Sign in</b> and press play on the walkthrough.</li>
+      <li><b>Grab the folder system</b> from the lesson and start with 0 · Start Here.</li>
+    </ol>
+  </div>
+  <a class="pill" href="https://portal.kyraaulani.art/">Sign in to your course <span>→</span></a>
+  <p class="small">No email after 10 minutes? Check your spam folder, or write to me at <a href="mailto:hello@kyraaulani.art">hello@kyraaulani.art</a>.</p>
+</div>
+</section>
