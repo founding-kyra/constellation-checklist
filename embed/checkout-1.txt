@@ -33,7 +33,7 @@
       <li>The Drive folder system, with a note in every folder</li>
       <li>The Logins Map</li>
     </ul>
-    <p class="pr" style="margin:0">$47<small>One-time</small></p>
+    <p class="pr" style="margin:0">$27<small>One-time</small></p>
   </div>
 </div>
 </section>
